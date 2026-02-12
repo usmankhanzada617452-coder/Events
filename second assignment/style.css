@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(120deg, #1e1e2f, #4b3c6b, #8a2be2); 
+    color: #fff;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;             
+    display: flex;                
+    flex-direction: column;       
+    justify-content: center;  
+    align-items: center;           
+    text-align: center;            
+    padding: 20px;
+}
+.button-container {
+    margin: 30px 0;
+}
+
+.bag-button {
+    padding: 12px 30px;
+    border-radius: 10px;
+    margin: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    background: linear-gradient(120deg, #b39ddb, #81d4fa, #f48fb1); 
+    color: #1e1e2f;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bag-button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+#card-summary {
+    margin-top: 50px;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="div">
+    <h1>Interactive Image Gallery</h1>
+
+    <div class="image-section">
+        <div class="image">
+            <img src="Images/png1.jpg" onmouseover="changeSrc(this, 'Images/png4.jpg')" onmouseleave="changeSrc(this)" alt="My Image">
+        </div>
+
+        <div class="image">
+           <img src="Images/png2.jpg" onmouseover="changeSrc(this, 'Images/png5.jpg')" onmouseleave="changeSrc(this)" alt="My Image">
+        </div>
+
+        <div class="image">
+            <img src="Images/png3.jpg" onmouseover="changeSrc(this, 'Images/png6.jpg')" onmouseleave="changeSrc(this)" alt="My Image">
+        </div>
+    </div>
+    <p>A growing web developer exploring creativity through code.Practicing daily to become better than yesterday.</p>
+    </div>
+     
+    <script>
+    window.onload = function() {
+        const images = document.querySelectorAll(".image-section img"); 
+        images.forEach(function(img){
+            img.dataset.original = img.src; 
+        });
+    }
+
+    function changeSrc(element, newSrc) {
+        if (newSrc) {
+            element.src = newSrc;
+        } else {
+            element.src = element.dataset.original;
+        }
+    }
+</script>
+
+</body>
+</html>

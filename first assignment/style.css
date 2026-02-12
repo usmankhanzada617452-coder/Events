@@ -1,0 +1,93 @@
+body{
+    min-height: 100vh;
+    background: linear-gradient(to right, #6a11cb, #2575fc); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+form{
+   justify-content: center;
+   gap: 15px;
+   display: flex;
+   flex-direction: column;
+
+   position: fixed;
+   left: 100px;
+   bottom: 28px;
+
+   width: 320px;
+   height: 420px;
+   padding: 20px;
+
+   background-color: rgba(red, green, blue, 0.08);
+   backdrop-filter: blur(8px);
+   border: 1px solid #2575fc;
+   border-radius: 12px;
+   animation: moveUp 1.2s ease forwards;
+}
+form:hover{
+    box-shadow: 0 15px 35px  rgba(0, 0, 0, 0.3);
+}
+form input{
+    margin-left: 10px;
+}
+th,td{
+    border: 1px solid aliceblue;
+    padding: 10px;
+text-align: center;}
+#studentname,#batch{
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background-color: #2575fc;
+    color: aliceblue;
+}
+#studentname::placeholder,
+#batch::placeholder{
+    color: aliceblue;
+    opacity: 0.9;
+}
+#submit{
+    padding: 12px ;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #2575fc;
+    color: aliceblue;
+    font-weight: bold;
+    transform: 0.3s ease;
+}
+#submit:hover{
+    transform: scale(1.05);
+}
+table{
+    margin-top: 80px;
+    border-collapse:collapse ;
+    width: 350px;
+    color: aliceblue;
+}
+@keyframes moveUp {
+    from {
+        transform: translateY(0);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(-200px);
+        opacity: 1;
+    }
+}
+#script-btn{
+    background-color:#2575fc;
+    color: aliceblue;
+    border: none;
+    outline: none;
+    padding: 5px 10px ;
+    border-radius: 5px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    font-family: Arial, sans-serif;
+}
+#tbody{
+    margin-bottom: 500px;
+}

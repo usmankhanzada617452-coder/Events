@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <form onsubmit="eventPerform(event) ;return false">
+        <label for="">
+        Student Name <input type="text" placeholder="Enter Your Name" id="studentname">
+        </label>
+        <br>
+        <label for="">
+        Batch <input type="text" placeholder="Enter Your Batch" id="batch">
+        </label>
+        <br>
+        <button type="submit" id="submit">Submit</button>
+        </form>
+
+        <table>
+            <thead>
+            <tr>
+                <th>Index</th>
+                <th>Name</th>
+                <th>Class</th>
+                <th></th>
+            </tr>
+            </thead>
+            <tbody id="tbody">               
+            </tbody>
+        </table>
+    <script>
+
+        let student = []
+
+        function eventPerform(event){
+            let studentName = document.getElementById("studentname").value ;
+            let studentBatch = document.getElementById("batch").value ;
+
+            let studentObj = {
+                Name : studentName ,
+                batch : studentBatch,
+            };
+            student.push(studentObj);
+            printTable()
+        }
+        function deleteFunction(index){
+            student.splice(index,1)
+            printTable()
+        }
+
+        function printTable(){
+            let rows =""
+            for(let i = 0; i < student.length; i++){
+                rows += `
+
+                <tr>
+            <td>${i}</td>
+            <td>${student[i].Name}</td>
+            <td>${student[i].batch}</td>
+            <td><button id="script-btn" onclick="deleteFunction(${i})">Delete</button></td>
+        </tr>`
+            }
+            document.getElementById("tbody").innerHTML = rows
+        }
+    </script>
+</body>
+</html>
